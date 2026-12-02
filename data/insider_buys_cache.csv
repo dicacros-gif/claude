@@ -1,4 +1,6 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-01 17:40:18,2026-11-27,BANC,"Banc of California, Inc.",Kauder Joseph,CFO,P - Purchase,$24.76,"+4,040","+$100,030","64,512"
+2026-12-01 17:36:03,2026-11-30,TRMD,Torm Plc,Smith Simon Mackenzie,Dir,P - Purchase,$34.76,"+2,891","+$100,491","2,891"
 2026-12-01 17:12:26,2026-11-30,APLD,Applied Digital Corp.,Miller Douglas S,Dir,P - Purchase,$13.79,"+20,000","+$275,800","219,309"
 2026-12-01 16:37:59,2026-11-30,NLY,Annaly Capital Management Inc,Wede Scott,Dir,P - Purchase,$17.50,"+50,000","+$875,000","100,000"
 2026-12-01 16:15:03,2026-11-27,UVV,Universal Corp /Va/,Wigner Preston Douglas,"COB, Pres, CEO",P - Purchase,$32.85,"+6,114","+$200,861","129,204"
@@ -497,5 +499,3 @@
 2026-09-28 17:01:19,2026-09-24,QVCG,"Qvc Group, Inc.",Goldentree Asset Management LP,10%,P - Purchase,$14.35,"+80,000","+$1,148,000","11,071,975"
 2026-09-28 16:32:02,2026-09-24,LLYVK,"Liberty Live Holdings, Inc.",Malone John C,10%,P - Purchase,$102.53,"+28,333","+$2,904,982","6,224,000"
 2026-09-28 16:30:14,2026-09-24,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$33.85,"+258,878","+$8,763,849","124,595,032"
-2026-09-28 16:05:12,2026-09-24,GPI,Group 1 Automotive Inc,"Conifer Management, L.L.C.",10%,P - Purchase,$249.62,"+126,288","+$31,524,452","1,638,578"
-2026-09-28 12:18:36,2026-09-18,ZUMZ,Zumiez Inc,Ellis Adam Christopher,Pres International,P - Purchase,$13.40,"+10,000","+$134,000","83,664"
