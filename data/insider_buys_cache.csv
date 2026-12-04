@@ -1,4 +1,7 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-03 21:20:17,2026-12-01,JBS,Jbs N.V.,Batista Wesley Mendonca,Dir,P - Purchase,$12.35,"+384,300","+$4,746,105","33,290,363"
+2026-12-03 21:19:38,2026-12-01,JBS,Jbs N.V.,Batista Joesley Mendonca,Dir,P - Purchase,$12.35,"+384,300","+$4,746,105","33,290,363"
+2026-12-03 18:26:19,2026-12-02,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$149.11,"+13,400","+$1,998,034","476,940"
 2026-12-03 17:15:45,2026-12-01,FUN,Six Flags Entertainment Corporation/New,Jaffer Rehan,Dir,P - Purchase,$11.82,"+345,000","+$4,079,050","8,445,000"
 2026-12-03 17:03:52,2026-12-02,FIVN,"Five9, Inc.",Ramakrishna Sudhakar,Dir,P - Purchase,$26.25,"+11,000","+$288,750","32,336"
 2026-12-03 16:15:52,2026-12-03,CGON,"Cg Oncology, Inc.",Kuan Arthur,CEO,P - Purchase,$85.32,"+20,000","+$1,706,400","248,916"
@@ -496,6 +499,3 @@
 2026-09-30 20:46:46,2026-09-28,GPI,Group 1 Automotive Inc,"Conifer Management, L.L.C.",10%,P - Purchase,$242.15,"+273,712","+$66,278,316","1,912,290"
 2026-09-30 19:52:20,2026-09-28,LEN,Lennar Corp /New/,Berkshire Hathaway Inc,10%,P - Purchase,$81.59,"+660,410","+$53,882,588","26,587,436"
 2026-09-30 17:29:36,2026-09-28,ADRX,"Adarx Pharmaceuticals, Inc.",Chimovits Erez,Dir,P - Purchase,$17.00,"+61,516","+$1,045,772","9,292,025"
-2026-09-30 17:25:39,2026-09-28,ADRX,"Adarx Pharmaceuticals, Inc.",Gordon Carl L,"Dir, 10%",P - Purchase,$17.00,"+950,000","+$16,150,000","588,235"
-2026-09-30 17:23:22,2026-09-28,ADRX,"Adarx Pharmaceuticals, Inc.",Orbimed Advisors LLC,"Dir, 10%",P - Purchase,$17.00,"+950,000","+$16,150,000","588,235"
-2026-09-30 17:00:43,2026-09-28,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$34.15,"+805,782","+$27,519,616","125,579,654"
