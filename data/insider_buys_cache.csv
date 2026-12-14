@@ -1,4 +1,7 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-14 15:14:21,2026-12-11,NWFL,Norwood Financial Corp,Carroll Joseph W,Dir,P - Purchase,$31.84,"+4,000","+$127,372","55,471"
+2026-12-14 12:45:29,2026-12-11,LKFN,Lakeland Financial Corp,Welch M Scott,Dir,P - Purchase,$54.29,"+10,000","+$542,897","222,006"
+2026-12-14 07:45:38,2026-12-10,MTDR,Matador Resources Co,Foran Joseph Wm,"COB, CEO",P - Purchase,$44.25,"+14,500","+$641,640","5,516,500"
 2026-12-11 18:20:09,2026-12-09,OIG,Orion180 Insurance Group Inc.,Deutsch Robert V,Dir,P - Purchase,$10.05,"+10,000","+$100,500","35,002"
 2026-12-11 17:17:54,2026-12-10,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$131.05,"+13,400","+$1,756,069","557,340"
 2026-12-11 16:45:34,2026-12-09,GAIIX,Gladstone Alternative Income Fund,Gladstone David,"CEO, 10%",P - Purchase,$10.38,"+39,829","+$413,524","1,049,829"
@@ -496,6 +499,3 @@
 2026-10-22 16:56:38,2026-10-22,RAPP,"Rapport Therapeutics, Inc.",Paul Steven M,Dir,P - Purchase,$27.28,"+35,714","+$974,278","555,022"
 2026-10-22 16:56:25,2026-10-22,RAPP,"Rapport Therapeutics, Inc.",Maraganore John,Dir,P - Purchase,$26.45,"+9,411","+$248,891","9,411"
 2026-10-21 19:24:01,2026-10-20,FBK,Fb Financial Corp,Ingram Orrin H II,Dir,P - Purchase,$52.88,"+29,081","+$1,537,788","124,391"
-2026-10-21 17:46:54,2026-10-21,RAPP,"Rapport Therapeutics, Inc.",Ignelzi Troy A.,CFO,P - Purchase,$26.10,"+5,500","+$143,550","15,500"
-2026-10-21 16:52:12,2026-10-19,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$34.51,"+162,024","+$5,591,238","130,010,127"
-2026-10-20 17:49:19,2026-10-20,DX,Dynex Capital Inc,Popenoe Smriti Laxman,"Co-CEO, Pres",P - Purchase,$13.05,"+12,000","+$156,560","548,203"
