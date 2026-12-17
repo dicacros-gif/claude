@@ -1,4 +1,6 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-17 10:36:06,2026-12-16,CMCL,Caledonia Mining Corp Plc,Gapare Victor,"Dir, 10%",P - Purchase,$17.25,"+14,494","+$249,998","2,469,616"
+2026-12-17 09:56:22,2026-12-16,LKFN,Lakeland Financial Corp,Welch M Scott,Dir,P - Purchase,$51.96,"+10,000","+$519,600","69,000"
 2026-12-16 21:15:03,2026-12-14,NMM,Navios Maritime Partners L.P.,Frangou Angeliki,"See Remarks, 10%",P - Purchase,$83.44,"+13,868","+$1,157,199","5,828,005"
 2026-12-16 20:31:34,2026-12-15,CE,Celanese Corp,Kyrish Chuck,"SVP, CFO",P - Purchase,$41.51,"+3,000","+$124,515","32,114"
 2026-12-16 18:51:41,2026-12-14,LOGC,Contextlogic Holdings Inc.,Levy Paul S,Dir,P - Purchase,$14.79,"+65,443","+$967,809","841,782"
@@ -497,5 +499,3 @@
 2026-11-02 11:49:49,2026-10-30,OCFC,Oceanfirst Financial Corp,Katsoulis Nicos,Dir,P - Purchase,$17.83,"+10,000","+$178,277","44,118"
 2026-11-02 07:54:42,2026-10-30,LSTR,Landstar System Inc,Lonegro Frank A,"Pres, CEO",P - Purchase,$142.92,"+5,000","+$714,619","28,110"
 2026-10-30 19:32:45,2026-10-28,RAPP,"Rapport Therapeutics, Inc.",Healy James,Dir,P - Purchase,$21.00,"+969,480","+$20,359,080","2,873,888"
-2026-10-30 19:25:13,2026-10-28,LYCA,"Lycia Therapeutics, Inc.","Venrock Healthcare Capital Partners Iii, L.P.",10%,P - Purchase,$25.78,"+25,004","+$644,711","6,850,237"
-2026-10-30 18:04:50,2026-10-28,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$35.26,"+245,898","+$8,671,495","131,869,568"
