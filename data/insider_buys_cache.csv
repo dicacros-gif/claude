@@ -1,4 +1,9 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-18 20:54:04,2026-12-16,DAL,"Delta Air Lines, Inc.",Berkshire Hathaway Inc,10%,P - Purchase,$80.83,"+3,815,762","+$308,416,553","69,607,000"
+2026-12-18 19:07:58,2026-12-16,FMFG,"Farmers & Merchants Bancshares, Inc.",Renbaum Barry J.,10%,P - Purchase,$18.67,"+6,998","+$130,653","342,429"
+2026-12-18 17:25:34,2026-12-16,IESC,"Ies Holdings, Inc.",Fouts John Louis,Dir,P - Purchase,$177.98,"+2,500","+$444,950","24,635"
+2026-12-18 16:37:29,2026-12-17,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$124.96,"+13,400","+$1,674,499","624,340"
+2026-12-18 16:30:11,2026-12-16,PINE,"Alpine Income Property Trust, Inc.","Cto Realty Growth, Inc.",10%,P - Purchase,$16.03,"+22,294","+$357,450","1,269,996"
 2026-12-18 07:00:53,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Hombach Robert J.,Dir,P - Purchase,$18.00,"+13,888","+$249,984","26,888"
 2026-12-18 07:00:31,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Peterson Sandra E,Dir,P - Purchase,$18.00,"+16,666","+$299,988","16,666"
 2026-12-18 07:00:19,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Gladstein Lana,GC,P - Purchase,$18.00,"+11,111","+$199,998","44,626"
@@ -494,8 +499,3 @@
 2026-11-03 17:09:12,2026-10-30,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$34.62,"+227,773","+$7,886,207","132,343,862"
 2026-11-03 16:35:30,2026-10-30,MGM,Mgm Resorts International,Meister Keith A.,Dir,P - Purchase,$29.64,"+1,745,592","+$51,740,827","7,093,570"
 2026-11-03 16:30:25,2026-11-02,LKQ,Lkq Corp,Powell Michael Scott,Dir,P - Purchase,$19.15,"+10,000","+$191,500","20,998"
-2026-11-03 16:30:23,2026-10-30,LKQ,Lkq Corp,Clarke Andrew C,Dir,P - Purchase,$18.35,"+21,800","+$400,030","56,850"
-2026-11-03 11:43:02,2026-11-02,CAT,Caterpillar Inc,Fish James C Jr,Dir,P - Purchase,$620.39,"+1,000","+$620,390","5,214"
-2026-11-03 08:40:17,2026-11-02,STRZ,Starz Entertainment Corp /Cn/,Hirsch Jeffrey,"Pres, CEO",P - Purchase,$22.13,"+5,000","+$110,650","561,111"
-2026-11-02 21:50:27,2026-11-02,ASPE,"Aspen Neuroscience, Inc.","Arch Venture Fund X, L.P.",10%,P - Purchase,$15.00,"+1,333,333","+$19,999,995","2,361,074"
-2026-11-02 21:46:27,2026-11-02,ASPE,"Aspen Neuroscience, Inc.","Arch Venture Partners Xiv, L.P.",10%,P - Purchase,$15.00,"+1,200,000","+$18,000,000","1,200,000"
