@@ -1,4 +1,6 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-23 06:05:02,2026-12-21,GLSI,"Greenwich Lifesciences, Inc.",Hallock Kenneth,"CEO, CFO, 10%",P - Purchase,$16.05,"+62,305","+$999,995","459,638"
+2026-12-23 06:00:31,2026-12-21,TSM,Taiwan Semiconductor Manufacturing Co Ltd,Hsu Kuo-Chin,VP,P - Purchase,$359.00,+300,"+$107,700","221,368"
 2026-12-22 17:29:25,2026-12-21,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$129.45,"+13,400","+$1,734,632","651,140"
 2026-12-22 16:30:16,2026-12-18,DMRA,"Damora Therapeutics, Inc.",Fairmount Funds Management LLC,"Dir, 10%",P - Purchase,$30.00,"+333,333","+$9,999,990","9,046,333"
 2026-12-22 16:18:39,2026-12-18,XZO,"Exzeo Group, Inc.",Baker Brook Armstrong,GC,P - Purchase,$13.94,"+10,020","+$139,679","251,435"
@@ -497,5 +499,3 @@
 2026-11-04 17:12:52,2026-11-02,LYCA,"Lycia Therapeutics, Inc.","Venrock Healthcare Capital Partners Iii, L.P.",10%,P - Purchase,$26.95,"+8,305","+$223,820","6,858,542"
 2026-11-04 17:08:50,2026-11-02,DOLE,Dole Plc,Pale Fire Capital Se,10%,P - Purchase,$13.10,"+986,557","+$12,921,444","11,269,177"
 2026-11-04 17:04:10,2026-11-03,HGV,Hilton Grand Vacations Inc.,Potter Leonard,Dir,P - Purchase,$41.55,"+2,500","+$103,875","107,075"
-2026-11-04 17:04:05,2026-11-02,HGV,Hilton Grand Vacations Inc.,Wang Mark D,See Remarks,P - Purchase,$40.92,"+12,200","+$499,224","916,715"
-2026-11-04 16:30:27,2026-11-02,UPBD,"Upbound Group, Inc.",Khouri Halim,"EVP, CFO",P - Purchase,$22.78,"+11,000","+$250,580","114,854"
