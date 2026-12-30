@@ -1,4 +1,5 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-30 09:32:47,2026-12-29,EFC,Ellington Financial Inc.,Penn Laurence,"CEO, Pres",P - Purchase,$11.60,"+10,000","+$115,973","648,406"
 2026-12-29 17:55:33,2026-12-28,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$127.57,"+13,400","+$1,709,446","704,740"
 2026-12-29 16:54:52,2026-12-24,BBTX,"Bambusa Therapeutics, Inc.","Ra Capital Management, L.P.","Dir, 10%",P - Purchase,$14.82,"+86,097","+$1,275,950","7,515,855"
 2026-12-29 11:27:39,2026-11-23,BY,"Byline Bancorp, Inc.",Howe Douglas D,"SVP, Treasurer",P - Purchase,$37.47,"+3,000","+$112,395","3,000"
@@ -498,4 +499,3 @@
 2026-11-05 16:30:08,2026-11-03,CRBG,"Corebridge Financial, Inc.",Nippon Life Insurance Co,10%,P - Purchase,$36.13,"+356,096","+$12,865,524","132,890,209"
 2026-11-05 16:30:06,2026-11-03,UPBD,"Upbound Group, Inc.",Karam Fahmi,CEO,P - Purchase,$22.71,"+4,407","+$100,083","258,912"
 2026-11-05 16:23:49,2026-11-04,SYY,Sysco Corp,Ondrof Thomas Gerard,Dir,P - Purchase,$76.62,"+2,500","+$191,550","2,500"
-2026-11-05 16:16:34,2026-11-04,CLX,Clorox Co /De/,Breber Pierre R,Dir,P - Purchase,$100.06,"+4,000","+$400,251","22,000"
