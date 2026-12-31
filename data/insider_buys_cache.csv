@@ -1,4 +1,5 @@
 ﻿신고일,거래일,티커,회사명,임원명,직책,거래유형,가격,수량,거래금액,보유주식
+2026-12-31 11:45:12,2026-12-29,CRK,Comstock Resources Inc,"Arkoma Drilling, L.P.",10%,P - Purchase,$10.19,"+736,257","+$7,499,998","209,129,077"
 2026-12-30 18:02:51,2026-12-28,KYMR,"Kymera Therapeutics, Inc.",Baker Bros. Advisors LP,"Dir, 10%",P - Purchase,$152.14,"+131,460","+$19,999,863","12,945,116"
 2026-12-30 16:53:14,2026-12-29,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,$128.19,"+13,400","+$1,717,733","718,140"
 2026-12-30 16:09:00,2026-12-30,VTS,"Vitesse Energy, Inc.",Henderson James P,CFO,P - Purchase,$13.17,"+10,000","+$131,700","212,477"
@@ -498,4 +499,3 @@
 2026-11-05 17:42:38,2026-11-04,BXMT,"Blackstone Mortgage Trust, Inc.",Johnson Timothy Steven,CEO,P - Purchase,$11.50,"+90,000","+$1,035,351","617,900"
 2026-11-05 17:35:48,2026-11-04,LYEL,"Lyell Immunopharma, Inc.","Arch Venture Partners Ix, LLC",10%,P - Purchase,$10.77,"+2,321,262","+$24,999,992","5,568,424"
 2026-11-05 17:34:18,2026-11-04,LYEL,"Lyell Immunopharma, Inc.","Arch Venture Fund Xiii, L.P.",10%,P - Purchase,$10.77,"+2,321,262","+$24,999,992","5,568,424"
-2026-11-05 17:24:41,2026-11-03,LBRT,Liberty Energy Inc.,Gusek Ron,"CEO, Pres",P - Purchase,$15.09,"+25,000","+$377,335","1,468,702"
